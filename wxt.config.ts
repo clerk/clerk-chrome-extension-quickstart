@@ -19,6 +19,7 @@ export default defineConfig({
     description: 'A basic implementation of Clerk with a WXT-based Chrome Extension.',
     key: import.meta.env.WXT_CRX_PUBLIC_KEY,
     permissions: ['cookies', 'storage'],
+    // Remove http://localhost/* before a production build
     host_permissions: [
       'http://localhost/*',
       `${import.meta.env.WXT_CLERK_FRONTEND_API}/*`,
