@@ -2,7 +2,7 @@
   "name": "clerk-chrome-extension-quickstart",
   "description": "A basic implementation of Clerk with a WXT-based Chrome Extension.",
   "private": true,
-  "version": "0.0.0",
+  "version": "0.0.1",
   "type": "module",
   "scripts": {
     "dev": "wxt",
